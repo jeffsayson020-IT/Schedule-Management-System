@@ -100,7 +100,7 @@ Schedule-Management-System/
 
 ### UML Class Diagram
 
-![UML class diagram of FindMyClassroom](docs/umldiagram.png)
+![UML class diagram of FindMyClassroom](docs/umldiagram.jpg)
 
 **How to read it**
 
