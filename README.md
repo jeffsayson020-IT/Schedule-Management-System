@@ -100,7 +100,7 @@ Schedule-Management-System/
 
 ### UML Class Diagram
 
-![UML class diagram of FindMyClassroom](docs/uml-class-diagram.png)
+![UML class diagram of FindMyClassroom](docs/umldiagram.png)
 
 **How to read it**
 
@@ -322,11 +322,11 @@ Thank you for taking the time to explore **Find My Classroom System**! We hope i
 
 | Name | Role |
 |------|------|
-| Member Name 1 | Project Lead / Developer |
-| Member Name 2 | Developer |
-| Member Name 3 | Documentation / Tester |
+| Sayson, Jefferson A. | Project Lead / Developer |
+| Papasin, Rheyn Justin M. | Developer |
+| Muñoz, Allen Joseph C. | Documentation / Tester |
 
-GitHub: [jeffsayson020-IT](https://github.com/jeffsayson020-IT)
+GitHub: [jeffsayson020-IT/Schedule-Management-System](https://github.com/jeffsayson020-IT/Schedule-Management-System)
 
 ---
 
